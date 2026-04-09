@@ -49,7 +49,7 @@ The goal is to identify the main causes for the churn in the telecom company.
 ---
 
 ### 📊 Dashboard Preview
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](images/dashboard_preview.PNG)
 
 ---
 
