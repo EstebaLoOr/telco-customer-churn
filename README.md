@@ -1,14 +1,14 @@
-# 📊 Telco customer churn
+# 📊 Telco customer churn analysis
 
-Identify the most important causes for the churn in the company's services / Identificar las causas más reelvantes que provocan el abandono de los servicios de la compañía
+Identifing the key drivers of customer churn in a telecommunications company. / Identificar las causas más relvantes que provocan el abandono de los servicios de la compañía
 
 ---
 
 ## 🇺🇸 English
 
 ### 📌 Overview
-This project focuses on analyzing the churn using MySQL and Power Bi.  
-The goal is to identify the main causes for the churn in the telecom company.
+This project analyzes customer churn using MySQL and Power BI.  
+The goal is to identify the key factors driving customer cancellation in a telecom company.
 
 ---
 
@@ -20,14 +20,14 @@ The goal is to identify the main causes for the churn in the telecom company.
 ---
 
 ### 🛠️ Tools & Technologies
-- MYSQL
+- MySQL
 - Power BI 
 
 ---
 
 ### 📂 Dataset
 - Source: Kaggle
-- Description: Brief explanation of the dataset
+- Description: Customer-level data including demographics, services, contract type, and billing information.
 - Size: (optional)
 
 ---
@@ -41,10 +41,10 @@ The goal is to identify the main causes for the churn in the telecom company.
 ---
 
 ### 📈 Key Insights
-- Insight 1: Contract type month to month have a rate churn of ~42.6%
-- Insight 2: Manual payment have higher churn rate (~34.5%) compared with automatic payment (~16%)
-- Insight 3: Customers with lower tenure have higher churn rate with ~50%
-- Insight 4: Churn rate gets higher along with monthly charge until third quartil, when it gets lower
+- Insight 1: Customers with month-to-month contracts have the highest churn rate (~42.6%)
+- Insight 2: Manual payment methods are associated with higher churn (~34.5%) compared to automatic payments (~16%)
+- Insight 3: Customers with lower tenure show significantly higher churn (~50%)
+- Insight 4: Churn does not follow a linear relationship with monthly charges, peaking in the third quartile before decreasing
 
 ---
 
@@ -54,10 +54,13 @@ The goal is to identify the main causes for the churn in the telecom company.
 ---
 
 ### 📁 Project Structure
-- SQL → telco_analysis.sql
-- dashboard → telco_dashboard.pbix
-- data → cleaned_telco_data.csv
-- images → dashboard_preview.PNG
+telco-customer-churn/
+│
+├── SQL/
+├── dashboard/
+├── data/
+├── images/
+└── README.md
 
 ---
 
@@ -124,7 +127,7 @@ Para ver el análisis completo:
 
 ## 👤 Author
 
-**Your Name**  
-- GitHub: [your profile link]  
-- LinkedIn: [your profile link]
+**Esteban López Ortega**  
+- GitHub: https://github.com/EstebaLoOr
+- LinkedIn: https://www.linkedin.com/in/esteban-l%C3%B3pez-ortega-711527102/
 
