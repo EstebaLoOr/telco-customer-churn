@@ -1,6 +1,6 @@
 # 📊 Telco customer churn analysis
 
-Identifing the key drivers of customer churn in a telecommunications company. / Identificar las causas más relvantes que provocan el abandono de los servicios de la compañía
+Identifying the key drivers of customer churn in a telecommunications company. / Identificar las causas más relvantes que provocan el abandono de los servicios de la compañía
 
 ---
 
@@ -41,10 +41,10 @@ The goal is to identify the key factors driving customer cancellation in a telec
 ---
 
 ### 📈 Key Insights
-- Insight 1: Customers with month-to-month contracts have the highest churn rate (~42.6%)
-- Insight 2: Manual payment methods are associated with higher churn (~34.5%) compared to automatic payments (~16%)
-- Insight 3: Customers with lower tenure show significantly higher churn (~50%)
-- Insight 4: Churn does not follow a linear relationship with monthly charges, peaking in the third quartile before decreasing
+- Customers with month-to-month contracts have the highest churn rate (~42.6%), indicating lower customer commitment compared to long-term contracts.
+- Manual payment methods are associated with higher churn (~34.5%) compared to automatic payments (~16%), suggesting friction in the payment process.
+- Customers with low tenure show significantly higher churn (~50%), indicating a higher risk of cancellation during the early stages of the customer lifecycle.
+- Churn does not follow a linear relationship with monthly charges, peaking in the third quartile before decreasing, suggesting that price alone is not the primary driver of churn.
 
 ---
 
@@ -68,20 +68,20 @@ telco-customer-churn/
 
 ### 📎 Additional Documentation
 For a more detailed explanation, check:
-[Detailed Analysis](docs/analysis.md)
+[Detailed Analysis](documentation/analysis.md)
 
 ---
 
 ## 🇪🇸 Español
 
 ### 📌 Descripción general
-Este proyecto analiza [problema/dominio] utilizando [herramientas].  
-El objetivo es identificar [objetivo principal].
+Este proyecto analiza la tasa de cancelación de los clientes utilizando MySQL y Power BI.  
+El objetivo es identificar los factores clave que conducen a los clientes a cancelar sus servicios contratados.
 
 ---
 
 ### 🎯 Objetivo
-- Entender [problema de negocio]
+- Entender la tasa de cancelación
 - Identificar patrones o tendencias
 - Generar insights para la toma de decisiones
 
@@ -89,14 +89,13 @@ El objetivo es identificar [objetivo principal].
 
 ### 🛠️ Herramientas utilizadas
 - SQL
-- Power BI / Tableau
-- Excel / Python (opcional)
+- Power BI 
 
 ---
 
 ### 📂 Dataset
-- Fuente: [Kaggle / empresa / etc.]
-- Descripción: Breve explicación del dataset
+- Fuente: Kaggle
+- Descripción: Datos a nivel consumidor, que incluye información demográfica, servicios contratados, tipos de contrato e información de facturación
 
 ---
 
@@ -109,27 +108,27 @@ El objetivo es identificar [objetivo principal].
 ---
 
 ### 📈 Insights principales
-- Insight 1
-- Insight 2
-- Insight 3
-- Insight 4
+- Los clientes con contratos "month-to-month" presentan la mayor tasa de cancelación (~42.6%), lo que indica un menor nivel de compromiso en comparación con contratos a largo plazo.
+- Los métodos de pago manuales están asociados a una mayor tasa de cancelación (~34.5%) frente a los pagos automáticos (~16%), lo que sugiere fricción en el proceso de pago.
+- Los clientes con menor antigüedad presentan una tasa de cancelación significativamente mayor (~50%), lo que indica un mayor riesgo durante las primeras etapas del ciclo de vida del cliente.
+- La tasa de cancelación no sigue una relación lineal con los cargos mensuales, alcanzando su punto máximo en el tercer cuartil antes de disminuir, lo que sugiere que el precio no es el único factor determinante del churn.
 
 ---
 
 ### 📊 Vista previa del dashboard
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](images/dashboard_preview.PNG)
 
 ---
 
 ### 📎 Documentación adicional
 Para ver el análisis completo:
-[Ver análisis detallado](docs/analysis.md)
+[Ver análisis detallado](documentation/analysis.md)
 
 ---
 
 ## 👤 Author
 
-**Esteban López Ortega**
+**Esteban López Ortega**  
 - GitHub: https://github.com/EstebaLoOr
 - LinkedIn: https://www.linkedin.com/in/esteban-l%C3%B3pez-ortega-711527102/
 
