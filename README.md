@@ -129,7 +129,7 @@ Para ver el análisis completo:
 
 ## 👤 Author
 
-**Esteban López Ortega**  
+**Esteban López Ortega**
 - GitHub: https://github.com/EstebaLoOr
 - LinkedIn: https://www.linkedin.com/in/esteban-l%C3%B3pez-ortega-711527102/
 
