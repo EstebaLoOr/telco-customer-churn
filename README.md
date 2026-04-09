@@ -54,10 +54,10 @@ The goal is to identify the main causes for the churn in the telecom company.
 ---
 
 ### 📁 Project Structure
-SQL → telco_analysis.sql
-dashboard → telco_dashboard.pbix
-data → cleaned_telco_data.csv
-images → dashboard_preview.PNG
+- SQL → telco_analysis.sql
+- dashboard → telco_dashboard.pbix
+- data → cleaned_telco_data.csv
+- images → dashboard_preview.PNG
 
 ---
 
