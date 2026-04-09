@@ -54,6 +54,7 @@ The goal is to identify the key factors driving customer cancellation in a telec
 ---
 
 ### 📁 Project Structure
+```
 telco-customer-churn/
 │
 ├── SQL/
@@ -61,6 +62,7 @@ telco-customer-churn/
 ├── data/
 ├── images/
 └── README.md
+```
 
 ---
 
